@@ -125,11 +125,11 @@ Put the # character at the beginning of row before the code:
 
 
 ```javascript
-`
+
 
 # DirectoryIndex index.html index.php
 
-`
+
 ```
 
 
